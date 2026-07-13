@@ -1,0 +1,7 @@
+# Docs and local notes — do not commit secrets
+.env
+*.keystore
+google-services.json
+*.apk
+node_modules/
+data/
